@@ -8,6 +8,6 @@
 
   services.mysql = {
     enable = true;
-    package = pkgs.mariadb; # MySQL-kompatibilis, ez a NixOS-standard
+    package = pkgs.mariadb;
   };
 }

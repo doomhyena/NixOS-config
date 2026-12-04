@@ -3,12 +3,11 @@
 {
   users.users.doomhyena = {
     isNormalUser = true;
-    description = "Csontos Kincső Anasztázia";
+    description = "Csontos Anasztázia";
     shell = pkgs.zsh;
     extraGroups = [
       "wheel"
       "docker"
-      "vboxusers"
       "scanner"
       "lp"
     ];

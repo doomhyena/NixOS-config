@@ -3,10 +3,8 @@
 {
   environment.systemPackages = with pkgs; [
     btop 
-    brave
     canon-cups-ufr2
     ccacheWrapper
-    claude-code
     cmakeCurses
     cmatrix
     cmake
@@ -30,13 +28,12 @@
     kubernetes-helm
     kdePackages.korganizer
     kind
-    lazydocker
     libreoffice
+    librewolf
     localsend
     mangohud
     maven 
     mono
-    neovim
     nodejs_22
     obsidian
     oh-my-posh 
@@ -60,7 +57,6 @@
     webkitgtk_6_0
     wl-clipboard 
     vesktop
-    vimPlugins.LazyVim
     vscode
   ];
 
